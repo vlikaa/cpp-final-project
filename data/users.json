@@ -1,0 +1,23 @@
+[
+    {
+        "m_id": "b8901da0a41f084075a894cf05755983",
+        "m_passwordHash": "6aa78d00db3b063d3af2554b822b1d17d8c5f85d395701bda854e58aab9a2312",
+        "m_passwordSalt": "cda984bd3e7650faff5c22e67a8d1a0f",
+        "m_role": 0,
+        "m_username": "user1"
+    },
+    {
+        "m_id": "b03aec56b65de41bb0e3e9e964d110f4",
+        "m_passwordHash": "c19d0cf23159c7eb4ccc05903dc1854f0c3a0ad0141de2652015ebd78d4b9f31",
+        "m_passwordSalt": "db52696f04f32a3b94ed01338fa36270",
+        "m_role": 0,
+        "m_username": "user2"
+    },
+    {
+        "m_id": "9d17ff0a31d597b4b79d4e976ae98de5",
+        "m_passwordHash": "dd1e767dc83bfeeb4293cb99c524b6384c2dea7b15282ae2e3dc13727ccff304",
+        "m_passwordSalt": "cb94469e8afa5252eb20f2bbb0bb482a",
+        "m_role": 0,
+        "m_username": "user3"
+    }
+]

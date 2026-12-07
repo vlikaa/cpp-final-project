@@ -1,0 +1,962 @@
+[
+    {
+        "m_amount": 398.48,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "9e4ed09dab9d2e36c623a2b9522ffd18",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 390.07,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "1858f43ba22cdd02205d4ea6b08357fb",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 223.47,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "340fba235d99ef39aa68a3d4d6c5c8ec",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 230.16,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "4f0a4295d54c79f192e01533ebf3e73b",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 72.29,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "4870d1b653b8ade12c3e63d91918f047",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 29.14,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "a8ae72bd71c25f87f958570fd86cae01",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 469.34,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "8106a4438f8ccb94dd4c1696a015152f",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 496.12,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "48bd2b0268ad14ac139cc10e6b735546",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 306.22,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "aef02aab8b804f6040ee52779164c4b1",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 12.5,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "6933c64266a1e389988414d26be95870",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 200.53,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "327402cbf31fe4b8273260919bb46f7c",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 486.91,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "3ff0393d35cf60bc6fc986f8faef2631",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 46.21,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "b8b70264bcf15c3c65df14c64cec36e8",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 191.85,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "4ff1f319579de2f0a8d9e61ee271c2ef",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 233.91,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "cb35865ebf4b9c4089a361bb44474168",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 340.48,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "47afe741127b2eca6cfe1a61001c9b49",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 7.61,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "ae12d7697f41cb808576c1efee7ba579",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 282.08,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "d9c6a9211c4f91b5689f372e661277bd",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 8.96,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "482c634a740c2532eb301f1a7b889bb2",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 121.27,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "02a6280b2ae3fa767262eabf688f1c78",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 305.39,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "773937aabe054418777332c14b30a9b1",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 87.51,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "d9bbd0e311a20407dbbb9e7e9d015480",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 91.93,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "c0f51c84fe395b7df406bc6f611f8358",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 213.15,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "8574a956212639318c31244507b840f3",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 284.28,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "97fa0e117d3a531ee5dd9f47e64bd0e7",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 421.3,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "e5db4a35d081dccffc9edd80900a8ba4",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 198.18,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "861437c988657c34efca9169d16cc78b",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 363.91,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "842826b68fd9a82c8920e79298fcc7c7",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 285.65,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "67c012c901a0ae087a1547b183c5221f",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 480.63,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "cfdfb6c447c565d01e7acc39fca9993d",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 373.92,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "845687e6d4e311723b6d0e942c843c8c",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 293.79,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "e59b33c9c762107e6d3fc73be3e70646",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 303.91,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "dd10985f863d79fec0032d370e832414",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 148.84,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "f20084cfbe52d1aa2f77c63070669d1e",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 8.8,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "b870d4af5d07bf65807b74d070effa04",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 198.04,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "d46c98ec0d3fbfb5129b4597c9b61148",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 8.02,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "3ae6613a07bb0bc134779889778c30d9",
+        "m_type": 0,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 355.96,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "ff845c8f02f7e77c16b92ea3177403f2",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 303.38,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "d47f82e34beec1bfc8c41c36a439024f",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 325.89,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "d101bcef11e6a66fcc57b05e7808f62d",
+        "m_type": 1,
+        "m_userId": "b8901da0a41f084075a894cf05755983"
+    },
+    {
+        "m_amount": 425.17,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "c49192584c8704cf257fcd4f57dfc0fb",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 48.61,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "1a778977d7899658e797e2712b9273d6",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 334.75,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "f1c79056dd9d0cf82c0b630ea140c2d5",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 296.06,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "3d9ba3dd78510584c4ccd8402c1bd688",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 281.06,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "36e7d6527ef27ff434880dfd6edd1b56",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 485.89,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "26c3e0dde9beb53d25107701db831eb7",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 361.15,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "098c3a4c4cd131b310494dbc06344a68",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 128.78,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "8da43d54943873272a11ef1d0f0225fb",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 355.62,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "4aad406e9f6edc8cb7a9d469d62ebabb",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 220.23,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "9df1a930e6807000a7ecc400e5fc666e",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 447.99,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "20cd9f8ac869c140136e0107a091b900",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 282.08,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "98a39441836af28127e43202464e3119",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 70.52,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "f73e80fe43136138a08eb34f8874656b",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 270.38,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "1ee9dfde24fa72077d53317ac5a8e736",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 471.49,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "c4baa78e796daf715826568dab520196",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 347.7,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "f60fc8f6b20083248198c03ed73bc1bb",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 312.55,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "803fe307e3fb746f09d48b1d1553f2ef",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 53.64,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "13ef401011faf19f8ec7026e6bdf5e59",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 110.0,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "10d4c770f95463385f3fdbcfaf1f45a8",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 441.76,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "76940a408119bc8a42ff0209d75eab75",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 61.92,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "af3f3c1a36000ec6258f39826bb36daa",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 453.51,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "ff7e8f24efc7e969bba8171b9f3bb1b7",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 324.2,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "d2ff6b41dd2d9580cf0f2489142aee21",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 176.93,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "f30349fd65c6e067644e5f88812515aa",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 83.16,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "8ebfe30e2973a0098dd7c1c857ae3a0b",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 242.93,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "f1bda934de7c72e3a084a6bf52ec757d",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 135.43,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "b9e8823bf75487f76ede0da80c8e2cde",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 84.97,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "8d5e1edcd7737cc06fafbea186bc5be4",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 279.49,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "e936ca3c26e299076ee15603a9cd5334",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 33.38,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "a0dbe29e0271aa4789e10dd5c1975dc0",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 124.19,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "1b4b45870116415d349474dd8d67a724",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 356.43,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "a74d4ac858d9ea98745a493ce4b76d22",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 498.88,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "3a8abf03905d12fed6c33621bd33e112",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 488.34,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "0c91325e5c61ecc778e8199f959c4452",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 17.49,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "16c10e11001f865acd03d04a2f581898",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 317.54,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "077535606c143af6b9e7325e6ae299bf",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 265.94,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "a4c0e7a7c3bd78d16e8b0499dc988fe1",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 276.89,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "ee088738906bc91cf10a1589eddeb9bd",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 41.34,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "01b5d6be703e89161f38adc5e93e005a",
+        "m_type": 1,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 121.84,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "331e500d8a03d08fa87e18b78f8ca20e",
+        "m_type": 0,
+        "m_userId": "b03aec56b65de41bb0e3e9e964d110f4"
+    },
+    {
+        "m_amount": 235.68,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "1cbc0e08e14a1aa2d19613bf3fd3ff14",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 200.01,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "5f48f0ce782ea71df413db569a458fa2",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 399.38,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "feef1265f951ee991a1bc1054aa73f08",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 254.59,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "0463a14a9f2bf276c314b2005d418de4",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 429.32,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "6829e2fa313bd1e77ae17898ca6a8d00",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 110.9,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "1ba8562a2d042fe6f26bfade59b8fb35",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 404.94,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "554f9445f5b15f035bb8656e9d57f081",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 48.99,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "0ce1ed0bac86901892ce54e02589db7b",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 199.39,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "44e60d3e747541a6f1e5b86692a307f7",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 419.02,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "8c26552a33f5f33297f03d31a19f4326",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 367.88,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "fdd76beb7e0517619fdf8170ce3ea256",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 271.18,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "b4b9ae9cdf11a4727a9cb7c7ad8e2333",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 115.04,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "fa1346b1e8c262ba33fc3e88c23c7d1d",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 491.11,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "e647d5b6d1f875a755a23564fef06549",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 131.15,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "d23d823eaabe4ab044707b5b701fb276",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 482.75,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "7f8d10244c7bcb51431bd3439475444f",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 441.44,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "b48fc65b269a130dcdf95e6962b21518",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 140.15,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "2e82df566f973dfa631efbc11c8c72bc",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 423.49,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "6b3d2aab971e5d68bf39297bb5aee987",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 202.85,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "2f98ebbc3ee65ffab23ab8dd1f4d91bc",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 425.62,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "180711f256ccdda109d306e89ddba9b6",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 392.89,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "929a2616fd49faeae2b0fdc2a75624f6",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 290.76,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "41f76936f6ffea41330c7c6f59b72ba4",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 470.13,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "841c3c242490a80a456cf32eb8c053b7",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 142.67,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "99335e39ace4b1af076719d75bcd32bf",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 243.32,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "24f9b7180fb070340424a0284fe8d5c1",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 497.24,
+        "m_categoryId": "8deec2b2320b2eeb773d44fb973038c9",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "a21cdbe4e229b87e8877c1a9d648af53",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 10.01,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "a13e2019a6378a0f2121db7d634bf1b6",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 90.23,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "e3997b8d89abfa2ff4b8e21ab1482d9c",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 372.34,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "6e6a5e6d165cdafad3cb771358714d4b",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 154.72,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "56e6be6117fd71317640c0bcc24a3afe",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 254.9,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "6bec4990dd8204f3f7884d42f080dbfa",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 125.98,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "265188d4a79062c426cef37b9efcf76b",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 489.47,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "4b10d1d8d0e96e930a1ebf0815609dd7",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 453.15,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "d6fa34d84e283221c96e19bc7a4f2082",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 175.69,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "a0d6ee028fd1c9abc5d265a72257d82a",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 334.79,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_id": "59555bd048f85d8bded613b81926d2dc",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 115.86,
+        "m_categoryId": "65b64224cd8b8c67e168f390eaf68f3b",
+        "m_currencyId": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_id": "60a9b756ae64d5285f4847932c70bd87",
+        "m_type": 0,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 286.43,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "fd33c001acbb5225fc1632070435c23d",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    },
+    {
+        "m_amount": 22.75,
+        "m_categoryId": "e601b26175b148274d45aae9959eade1",
+        "m_currencyId": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_id": "8bc7ecba6e33dcc3d450522486c89cbc",
+        "m_type": 1,
+        "m_userId": "9d17ff0a31d597b4b79d4e976ae98de5"
+    }
+]

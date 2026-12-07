@@ -1,0 +1,17 @@
+[
+    {
+        "m_code": "AZN",
+        "m_id": "d2f9d6634c7916b42836ac7834f4d760",
+        "m_symbol": "₼"
+    },
+    {
+        "m_code": "USD",
+        "m_id": "2446f3a66ff39a62e08e7c9896f74fc4",
+        "m_symbol": "$"
+    },
+    {
+        "m_code": "RUB",
+        "m_id": "2400ea763bcd72d67af5db8e1aa51b28",
+        "m_symbol": "₽"
+    }
+]
