@@ -1,7 +1,7 @@
 #include "IdGenerator.h"
 
 #include <iomanip>
-#include <iostream>
+#include <sstream>
 #include <random>
 
 std::string IdGenerator::generate() {
